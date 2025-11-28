@@ -1,0 +1,35 @@
+<div class="container">
+    <div class="card">
+        <div class="card-header">
+            <div class="row d-flex justify-content-center">
+                <div class="col-md-6 text-center">Prueba Datos</div>
+                <div class="col-md-6 text-end">
+                    <button type="button" (click)="loadData()" class="btn btn-secondary btn-sm">
+                        <span class="material-symbols-outlined">search</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="card-body">
+            <div class="row d-flex justify-content-center">
+                <table *ngIf="pData && pData.length > 0" class="table table-striped" style="width: 80%;">
+                    <thead>
+                        <tr>
+                            <th class="text-center" style="width: 30%;">#</th>
+                            <th class="text-center" style="width: 30%;">Usuario</th>
+                            <th class="text-center" style="width: 40%;">Correo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr *ngFor="let item of pData">
+                            <td class="text-center">{{ item.contador }}</td>
+                            <td class="text-left">{{ item.usuario }}</td>
+                            <td class="text-left">{{ item.correo }}</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</div>

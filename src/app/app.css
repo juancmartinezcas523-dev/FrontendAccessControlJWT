@@ -1,0 +1,8 @@
+.contenedor {
+    overflow-y: auto;
+    overflow-x: auto;
+    margin-top: 46px;
+    margin-left: auto;
+    margin-right: auto;
+    height: calc(100vh - 75px);
+}
